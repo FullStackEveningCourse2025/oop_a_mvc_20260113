@@ -1,0 +1,45 @@
+﻿
+@{
+
+
+    var subjects = new List<string>
+    {
+        "Mathematics",
+        "Physics",
+        "Chemistry",
+        "Biology",
+        "History",
+        "Geography",
+        "English Literature",
+        "Computer Science"
+    };  
+}
+<h1>Subjects</h1>
+<ul class="list-group">
+@foreach(var subject in subjects)
+{
+    <li class="list-group-item">@subject</li>
+}
+</ul>
+
+<hr />
+<table class="table table-striped">
+    <thead>
+        <tr><th>Subject</th><th>Length</th></tr>
+    </thead>
+    <tbody>
+    @foreach (var subject in subjects)
+    {
+        <tr><td>@subject</td><td>@subject.Length</td></tr>
+    }
+    </tbody>
+</table>
+<hr />
+
+<select class="form-control">
+    @foreach (var subject in subjects)
+    {
+        <option value="@subject">@subject</option>
+    }
+</select>
+    
