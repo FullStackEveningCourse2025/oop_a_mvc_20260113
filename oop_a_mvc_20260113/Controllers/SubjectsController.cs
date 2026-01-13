@@ -4,10 +4,8 @@ namespace oop_a_mvc_20260113.Controllers
 {
     public class SubjectsController : Controller
     {
-        public IActionResult Index()
-        {
-
-            var subjects = new List<string>
+    
+        private static List<string> GetSubjects() => new List<string>
     {
         "Mathematics",
         "Physics",
@@ -19,6 +17,11 @@ namespace oop_a_mvc_20260113.Controllers
         "Computer Science",
         "History of Batman"
     };
+
+        public IActionResult Index()
+        {
+
+            var subjects = GetSubjects();
 
 
 
